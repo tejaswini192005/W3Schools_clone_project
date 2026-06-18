@@ -1,0 +1,43 @@
+    <!-- ================= Top Navbar ================= -->
+    <nav class="navbar navbar-expand-lg top-nav">
+        <div class="container-fluid">
+
+            <a class="navbar-brand logo" href="#"><img src="{{ url_for('static' , filename='images/favicon.png') }}" alt="image Not Found..!"> Skills IT
+                Academy....!</a>
+
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#topMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="topMenu">
+                <ul class="navbar-nav me-auto">
+
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <li class="nav-item"><a class="nav-link" href="/tutorial">Tutorials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/certificate">Certificates</a></li>
+                    
+
+                </ul>
+                <form class="d-flex">
+                    <a href="/login" class="btn btn-signin">SignIn</a>
+                </form>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ================= Scrollable Subject Navbar ================= -->
+    <div class="subject-navbar">
+
+        <button class="scroll-btn left-btn" onclick="scrollLeftMenu()">❮</button>
+
+        <div class="subject-container" id="subjectMenu">
+
+            {% for subject in subjects %}
+                <a href="/course/{{subject[0]}}" class="subject-link"> {{ subject[1] }} </a>
+            {% endfor %}
+
+        </div>
+
+        <button class="scroll-btn right-btn" onclick="scrollRightMenu()">❯</button>
+    </div>

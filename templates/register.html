@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="{{ url_for('static' , filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static' , filename='fonts/css/all.min.css') }}">
+
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .register-box {
+            background: #e6e6e6;
+            padding: 35px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 420px;
+        }
+
+        .social-box {
+            border: 1px solid #ccc;
+        }
+
+        .social-box .col {
+            padding: 12px;
+            border-right: 1px solid #ccc;
+            cursor: pointer;
+        }
+
+        .social-box .col:last-child {
+            border-right: none;
+        }
+
+        .form-control {
+            height: 45px;
+            border-radius: 8px;
+        }
+
+        .btn-success {
+            background-color: #0b3d1c;
+            border: none;
+            height: 45px;
+            border-radius: 8px;
+        }
+
+        .btn-success:hover {
+            background-color: #062c13;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+    
+
+    <div class="register-box text-center">
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }}">{{ message }}</div>
+            {% endfor %}
+        {% endwith %}
+
+        <h2 class="fw-bold mb-2">Register</h2>
+
+        <p class="text-muted">
+            Create your account to continue <br>
+            Already have an account?
+            <a href="/login" class="text-success text-decoration-none">Login</a>
+        </p>
+
+        <!-- Social Icons -->
+        <div class="row text-center social-box mb-3">
+            <div class="col">
+                <i class="fa-brands fa-google text-danger fs-5"></i>
+            </div>
+            <div class="col">
+                <i class="fa-brands fa-facebook text-primary fs-5"></i>
+            </div>
+            <div class="col">
+                <i class="fa-brands fa-github fs-5"></i>
+            </div>
+        </div>
+
+        <div class="text-muted mb-3">or</div>
+
+        <!-- Form -->
+        <form action="" method="POST">
+            <input type="text" class="form-control mb-3" placeholder="First Name" name="first_name">
+            <input type="text" class="form-control mb-3" placeholder="Last Name" name="last_name">
+            <input type="email" class="form-control mb-3" placeholder="Email" name="email">
+            <input type="password" class="form-control mb-2" placeholder="Password" name="password">
+
+            <div class="text-start mb-3">
+                <a href="#" class="text-dark text-decoration-none small">
+                    Forget your password?
+                </a>
+            </div>
+
+            <button class="btn btn-success w-100" type="submit">
+                Create Account
+            </button>
+        </form>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for( 'static' , filename='js/bootstrap.bundle.min.js') }}"></script>
+</body>
+</html>

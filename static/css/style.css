@@ -1,0 +1,398 @@
+/* ---------- Top Navbar ---------- */
+.top-nav{
+    background-color:white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.top-nav .nav-link{
+    color: #374151 !important;  
+    font-size: 15px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.top-nav .nav-link:hover{
+    background: rgba(230, 57, 123, 0.1);   /* soft pink background */
+    color: rgb(230, 57, 123) !important;   /* main pink color */
+}
+
+.logo{
+    font-weight:bold;
+    font-size:22px;
+    color:black;
+    /* gradient color */
+    background: linear-gradient(90deg, #ff9a3c, #ff4d9d, #7b2cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+     /* background:linear-gradient(90deg,#ff9a3c,#ff4d9d,#7b2cff);
+    -webkit-background-clip:text;
+    color:transparent; */
+}
+.logo img{
+height:40px;
+width:auto;
+object-fit:contain;
+vertical-align:middle;
+}
+/* button gradient css */
+.btn-search {
+    font-size: 16px;
+    padding: 8px 16px;
+    border: none;
+    color: white;
+    background: linear-gradient(90deg, #ff9a3c, #ff4d9d, #7b2cff);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ===== Sign In Button (Single Color) ===== */
+.btn-signin{
+    background-color:rgb(230, 57, 123);   /* Professional Indigo */
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    border: none;
+
+}
+
+.btn-signin:hover{
+    background-color:rgb(230, 57, 123);   /* Darker on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(99,102,241,0.3);
+}
+form a{
+    text-decoration: none;
+    display: inline-block;
+    padding: 6px 12px;
+    margin-left: 6px;
+}
+
+
+/* ---------- Scroll Subject Navbar ---------- */
+.subject-navbar{
+    background: linear-gradient(90deg, #111827, #1f2937);
+    position: sticky;
+    top: 56px;
+    z-index: 999;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+.subject-container{
+    display:flex;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    white-space:nowrap;
+    padding:0 40px;
+}
+
+.subject-container::-webkit-scrollbar{
+    display:none;
+}
+
+.subject-link{
+    color: #e5e7eb;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    flex: 0 0 auto;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+
+.subject-link:hover{
+    background: #6366f1;
+    color: white;
+}
+
+.scroll-btn{
+    position:absolute;
+    top:0;
+    bottom:0;
+    width:40px;
+    border:none;
+    background:#282A35;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.left-btn{ left:0; }
+.right-btn{ right:0; }
+
+.main-layout
+{
+    height: 85vh;
+    display: flex;
+}
+.sideber{
+    background: linear-gradient(180deg, #cd44b8, #7a42da, #7b2cff); /* Gradient color */
+    width: 250px;        /* Sidebar width */
+    padding: 10px;       /* Inner space */
+    overflow-y: auto;    /* Scroll if content is more */
+    color: white;        /* Text color */
+}
+
+.sideber a{
+    color: #f1f5f9;
+    display: block;
+    padding: 10px 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.sideber a:hover{
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+.dropdown-btn
+{
+    width: 100%;
+    border: none;
+    background-color: lightgray;
+    padding: 8px;
+    text-align: left;
+    
+}
+.dropdown-btn:hover
+{
+     background: linear-gradient(90deg, #ff9a3c, #ff4d9d, #7b2cff); /* Same gradient */
+    color: white;
+}
+.dropdown-container
+{
+    display: none;
+    padding-left: 10px;
+    background-color: silver;
+}
+
+.content
+{
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+.section{
+    display: none;
+}
+.section.active{
+    display: block;
+}
+
+.footer
+{
+    background-color: black;
+    color: white;
+    padding: 60px 40px 30px;
+    font-size: 15px;
+}
+.footer a{
+    display: block;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+.footer a:hover
+{
+    color: rgb(76, 25, 218);
+}
+.footer-top-links
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.footer-top-links a
+{
+    color: white;
+    font-size: 600;
+    margin-right: 20px;
+}
+footer h5
+{
+    font-size: 15px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.footer-social
+{
+    text-align: center;
+    margin-top: 30px;
+}
+.footer-social a{
+    display: inline-block;
+    margin: 0px;
+    font-size: 14px;
+    color: white;
+}
+
+.footer-bottom
+{
+    
+    margin-top: 20px;
+    font-size: 13px;
+    color: lightgray;
+    text-align: center;
+}
+
+.hero{
+    background: #1e293b;   /* Soft navy */
+    padding: 100px 20px;
+    color: white;
+}
+.hero h1{
+    font-size: 70px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.subtitle
+{
+    color: rgb(167, 167, 90);
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+.search-box input{
+   width: 60%; 
+   padding: 15px;
+   border: none;
+   border-radius: 30px 0px 0px 30px;
+}
+.search-box button
+{
+    padding: 15px 25px;
+    border: none;
+    background: rgb(230, 57, 123);
+    color: white;
+    border-radius: 0px 30px 30px 0px;
+}
+.start-link a{
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+}
+.login-box
+{
+    background: rgb(232, 230, 230);
+    padding: 25px;
+    border-radius: 10px;
+}
+.social div{
+    border: 1px solid lightgrey;
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.fa-google{
+    color: rgb(196, 65, 65);
+    font-size: 22px;
+}
+.fa-facebook
+{
+    color: blue;
+    font-size: 22px;
+}
+.fa-square-github
+{
+    color: darkblue;
+    font-size: 22px;
+}
+.social div:hover i
+{
+    transform: scale(1.1);
+    transition: 0.25;
+}
+body{
+    background: lightgray;
+}
+
+body{
+    background:#f4f6f9;
+    font-family:Segoe UI;
+}
+
+.fa-youtube{
+    color: rgb(233, 19, 19);
+    font-size: 22px;
+}
+
+.fa-linkedin{
+    color: #069dee;
+    font-size: 22px;
+}
+
+.fa-discord{
+    color: #7289da;
+    font-size: 22px;
+}
+
+.fa-instagram{
+    background: linear-gradient(
+        45deg,
+        #f58529,
+        #feda77,
+        #dd2a7b,
+        #8134af,
+        #515bd4
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 22px;
+}
+/* ===== Sidebar ===== */
+.sidebar{
+    position:fixed;
+    width:240px;
+    height:100vh;
+    background:#0f172a;
+    padding-top:20px;
+}
+
+.sidebar h5{
+    color:#fff;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:#cbd5e1;
+    padding:12px 18px;
+    text-decoration:none;
+}
+
+.sidebar a:hover{
+    background:#1e293b;
+    color:#fff;
+}
+
+/* ===== Main ===== */
+.main{
+    margin-left:240px;
+    padding:25px;
+}
+
+.card{
+    border-radius:12px;
+    border:none;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}

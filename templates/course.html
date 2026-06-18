@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>JavaScript Tutorial</title>
+
+    {% include 'links.html' %}
+
+</head>
+
+<body>
+
+   {% include 'nav.html' %}
+
+    <div class="main-layout">
+
+        <div class="sideber">
+            <h5> {{ subject_name }} </h5>
+
+            {% for sec_id, sec in sections.items() %}
+
+                <button class="dropdown-btn">
+                    {{ sec.section_title }} ▼
+                </button>
+
+                <div class="dropdown-container">
+                    {% for lesson in sec.lessons %}
+                        <a href="javascript:void(0)" onclick="showSection('lesson-{{ lesson.lesson_id }}')">
+                            {{ lesson.lesson_title }}
+                        </a>
+                    {% endfor %}
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+
+        <div class="content">
+
+            {% for sec in sections.values() %}
+                {% for lesson in sec.lessons %}
+
+                    <div id="lesson-{{ lesson.lesson_id }}"
+                        class="section {% if lesson.active %}active{% endif %}">
+
+                        <h1>{{ lesson.lesson_title }}</h1>
+                        <p>{{ lesson.content }}</p>
+
+                    </div>
+
+                {% endfor %}
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+
+    {% include 'footer.html' %}
+
+
+</body>
+
+</html>

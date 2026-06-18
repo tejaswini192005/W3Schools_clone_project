@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='fonts/css/all.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/style.css') }}">
+</head>
+
+<body>
+
+{% include 'dashboard-links.html' %}
+
+<div class="main">
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <div class="alert alert-{{ category }}" role="alert"> {{ message }}</div>
+        {% endfor %}
+    {% endwith %}
+
+    <br>
+
+<div class="topbar">
+<h3 class="mb-0">Hi {{ user.first_name }} 👋</h3>
+<a href="/logout" class="btn btn-danger">
+<i class="fa fa-right-from-bracket me-2"></i>Logout
+</a>
+</div>
+
+<div class="row">
+
+<div class="col-md-3 mb-3">
+<div class="card shadow-sm text-center p-3"><h6>Courses</h6><h3>5</h3></div>
+</div>
+
+<div class="col-md-3 mb-3">
+<div class="card shadow-sm text-center p-3"><h6>Completed</h6><h3>2</h3></div>
+</div>
+
+<div class="col-md-3 mb-3">
+<div class="card shadow-sm text-center p-3"><h6>Quiz</h6><h3>10</h3></div>
+</div>
+
+<div class="col-md-3 mb-3">
+<div class="card shadow-sm text-center p-3"><h6>Certificates</h6><h3>2</h3></div>
+</div>
+
+</div>
+
+<div class="card shadow-sm mb-4">
+<div class="card-header fw-semibold">Continue Learning</div>
+<div class="card-body">
+<ul class="list-group">
+<li class="list-group-item d-flex justify-content-between">
+Learn all courses <a href="/" class="btn btn-sm btn-primary">courses</a>
+
+</li>
+</ul>
+</div>
+</div>
+
+</div>
+</body>
+</html>

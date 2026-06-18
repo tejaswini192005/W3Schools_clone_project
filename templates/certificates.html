@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificates</title>
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/style.css') }}">
+</head>
+
+<body>
+
+{% include 'dashboard-links.html' %}
+
+<div class="main">
+<div class="topbar">
+<h3>Certificates</h3>
+<a href="/logout" class="btn btn-danger">Logout</a>
+</div>
+
+<div class="card p-3 shadow-sm">
+<h3 class="mb-0">Hi {{ user.first_name }} 👋</h3>
+<h5>Java Full Course Certificate</h5>
+<p>Status: Completed</p>
+<button class="btn btn-primary">Download</button>
+</div>
+
+</div>
+</body>
+</html>

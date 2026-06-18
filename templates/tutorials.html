@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tutorials</title>
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/style.css') }}">
+</head>
+
+<body>
+
+{% include 'dashboard-links.html' %}
+
+<div class="main">
+<div class="topbar">
+<h3>Tutorials</h3>
+<a href="/logout" class="btn btn-danger">Logout</a>
+</div>
+
+<ul class="list-group">
+<li class="list-group-item">HTML Introduction</li>
+<li class="list-group-item">CSS Flexbox</li>
+<li class="list-group-item">Java OOP</li>
+<li class="list-group-item">Spring Boot Basics</li>
+</ul>
+
+</div>
+</body>
+</html>

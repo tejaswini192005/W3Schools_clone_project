@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Progress</title>
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/style.css') }}">
+</head>
+
+<body>
+
+{% include 'dashboard-links.html' %}
+
+
+<div class="main">
+<div class="topbar">
+<h3>Course Progress</h3>
+<a href="index.html" class="btn btn-danger">Logout</a>
+</div>
+
+<p>Java Course</p>
+<div class="progress mb-3">
+<div class="progress-bar bg-success" style="width:70%">70%</div>
+</div>
+
+<p>Python Course</p>
+<div class="progress">
+<div class="progress-bar bg-info" style="width:40%">40%</div>
+</div>
+
+</div>
+</body>
+</html>

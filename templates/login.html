@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #e6e4df;
+            padding: 40px;
+            width: 380px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin: 5px 0;
+        }
+
+        .card a {
+            color: #2f6f5e;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .social-login {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+
+        .social-login div {
+            flex: 1;
+            padding: 12px;
+            margin: 0 5px;
+            background: #fff;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .social-login div i {
+            font-size: 20px;
+        }
+
+        .or {
+            margin: 15px 0;
+            color: #555;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .forgot {
+            text-align: left;
+            font-size: 14px;
+        }
+
+        .forgot a {
+            color: #333;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background-color: #0b3d2e;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #092c21;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <div class="alert alert-{{ category }}" role="alert"> {{ message }}</div>
+        {% endfor %}
+    {% endwith %}
+
+    <h2>Sign In</h2>
+    <p>Get access to more learning features</p>
+    <p>Don't have an account? <a href="/register">Register</a></p>
+
+    <div class="social-login">
+        <div><i class="fab fa-google" style="color:red;"></i></div>
+        <div><i class="fab fa-facebook-f" style="color:#1877F2;"></i></div>
+        <div><i class="fab fa-github"></i></div>
+    </div>
+
+    <div class="or">or</div>
+    <form action="" method="POST">
+        <input type="email" placeholder="email" name="email">
+        <input type="password" placeholder="password" name="password">
+
+        <div class="forgot">
+            <a href="#">Forgot your password?</a>
+        </div>
+
+        <button type="submit">Sign In</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

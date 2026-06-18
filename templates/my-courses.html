@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Courses</title>
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='fonts/css/all.min.css') }} ">
+<link rel="stylesheet" href="{{ url_for( 'static' , filename='css/style.css') }} ">
+</head>
+
+<body>
+
+{% include 'dashboard-links.html' %}
+
+<div class="main">
+<div class="topbar">
+<h3>My Courses</h3>
+<a href="index.html" class="btn btn-danger">Logout</a>
+</div>
+
+<div class="row">
+<div class="col-md-4">
+<div class="card shadow-sm p-3">
+<h5>Java Full Course</h5>
+<p>Duration 20h</p>
+<button class="btn btn-success">Continue</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow-sm p-3">
+<h5>Python Basics</h5>
+<p>Duration 10h</p>
+<button class="btn btn-success">Continue</button>
+</div>
+</div>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz</title>
+<link rel="stylesheet" href="{{ url_for ('static' , filename='css/bootstrap.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static' , filename='css/style.css') }}">
+</head>
+
+<body>
+
+{% include 'dashboard-links.html' %}
+
+<div class="main">
+<div class="topbar">
+<h3>Quiz Attempts</h3>
+<a href="index.html" class="btn btn-danger">Logout</a>
+</div>
+
+<table class="table table-bordered">
+<tr><th>Quiz</th><th>Score</th><th>Date</th></tr>
+<tr><td>HTML Quiz</td><td>85%</td><td>10 Feb</td></tr>
+<tr><td>Java Quiz</td><td>92%</td><td>12 Feb</td></tr>
+</table>
+
+</div>
+</body>
+</html>
